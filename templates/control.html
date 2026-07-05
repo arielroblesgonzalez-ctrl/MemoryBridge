@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>MAFEO Control</title>
+
+<link rel="stylesheet" href="/static/styles.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>MAFEO Companion</h1>
+
+<div class="panel">
+
+<a href="/toggle_microphone" class="btn">
+Micrófono: {{ "ON" if mafeo.microfono_activo else "OFF" }}
+</a>
+
+<a href="/toggle_voice" class="btn">
+Voz: {{ "ON" if mafeo.voz_activa else "OFF" }}
+</a>
+
+<a href="/config" class="btn secondary">
+Configuración
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
